@@ -345,17 +345,13 @@
         setTheme(isDark ? "linen" : "kintsugi");
       });
 
-      // Lightweight, crisp QR via official Google Charts-free public SVG fallback (pure deterministic matrix via qrserver or built-in minimal QR)
-      // Use zero-dependency crisp QR image from api.qrserver.com with graceful fallback
+      // Self-hosted zero-dependency vector QR SVG (loads in 0ms, never fails on adblock/corporate networks)
       const qrMount = document.getElementById("qrMount");
-      const qrUrl = window.location.href.split("#")[0];
       const qrImg = document.createElement("img");
-      qrImg.alt = "QR Code";
+      qrImg.alt = "OYMA / CARVE QR Code";
       qrImg.width = 70;
       qrImg.height = 70;
-      qrImg.loading = "lazy";
-      qrImg.src = "https://api.qrserver.com/v1/create-qr-code/?size=140x140&margin=2&color=201914&bgcolor=FFFFFF&data=" + encodeURIComponent(qrUrl);
-      qrImg.onerror = function () { qrMount.parentElement.style.display = "none"; };
+      qrImg.src = "assets/img/oyma-qr.svg";
       qrMount.appendChild(qrImg);
 
       applyLang(curLang);
