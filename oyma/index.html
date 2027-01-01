@@ -59,7 +59,7 @@
             <div class="eyebrow"><span class="dot-live"></span> Free &amp; 100% Offline Ceramic Puzzle</div>
             <div class="app-head">
               <img class="hero-app-icon" src="assets/img/app-icon.webp" onerror="this.src='assets/img/app-icon.png'" alt="CARVE" width="78" height="78">
-              <h1>Don’t place blocks —<br>carve the layers.</h1>
+              <h1>Don’t stack blocks.<br>Carve the layers.</h1>
             </div>
             <p class="hero-sub">
               Peel stacked stoneware and porcelain tiles off the board to uncover hidden colors underneath.
@@ -307,6 +307,8 @@
           if (DICT[lang][k]) el.textContent = DICT[lang][k];
         });
         applyShot(curShot);
+        const isDarkNow = document.documentElement.getAttribute("data-theme") === "kintsugi";
+        themeBtn.textContent = isDarkNow ? (lang === "tr" ? "Keten" : "Linen") : "Kintsugi";
       }
 
       function applyShot(shot) {
