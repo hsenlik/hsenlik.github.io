@@ -2,213 +2,364 @@
 <html lang="tr">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>OYMA / CARVE — Legal, Privacy &amp; Support | YCS STUDIO</title>
-  <meta name="description" content="Official Privacy Policy, Terms of Use, and Player Support portal for OYMA: Kil &amp; Seramik Bulmaca / CARVE: Clay &amp; Tile Puzzle by YCS STUDIO.">
-  <link rel="stylesheet" href="assets/legal.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>OYMA / CARVE — Katmanlı Seramik Oyma Bulmacası · Ücretsiz İndir</title>
+  <meta name="description" content="Blok dizme — katmanları OY! 100.000+ doğrulanmış bölüm, Sonsuz Oyma modu, 6 seramik atölyesi, can yok, süre yok, %100 internetsiz. iOS & Android için ücretsiz indir.">
+  <meta property="og:title" content="OYMA / CARVE — Layered Ceramic Carving Puzzle">
+  <meta property="og:description" content="Peel stacked ceramic tiles to unlock hidden colors underneath. 100,000+ levels, zero hearts, 100% offline. Free on iOS & Android.">
+  <meta property="og:image" content="https://hsenlik.github.io/oyma/assets/img/app-icon.png">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#F6EFE4">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/app-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/landing.css">
 </head>
 <body>
   <header class="topbar">
-    <div class="topbar-inner">
+    <div class="wrap topbar-inner">
       <a class="brand" href="index.html">
-        <span class="brand-mark">O</span>
-        <span>OYMA / CARVE</span>
+        <img class="brand-icon" src="assets/img/app-icon.webp" onerror="this.src='assets/img/app-icon.png'" alt="OYMA / CARVE Icon" width="36" height="36">
+        <span>
+          OYMA / CARVE
+          <span class="brand-sub">YCS STUDIO</span>
+        </span>
       </a>
-      <div class="nav-controls">
-        <nav class="nav-links" aria-label="Primary">
-          <a href="index.html" class="active">Home</a>
-          <a href="privacy.html">Privacy</a>
-          <a href="terms.html">Terms</a>
-          <a href="support.html">Support</a>
-        </nav>
-        <div class="pill-group" role="group" aria-label="Language">
-          <button type="button" class="pill-btn active" data-set-lang="tr">TR</button>
-          <button type="button" class="pill-btn" data-set-lang="en">EN</button>
+      <div class="controls">
+        <div class="seg" role="group" aria-label="Language">
+          <button type="button" data-lang-btn="tr" class="active">TR</button>
+          <button type="button" data-lang-btn="en">EN</button>
         </div>
-        <button type="button" class="theme-btn" id="themeToggle" aria-label="Toggle theme">Walnut / Linen</button>
+        <button type="button" class="theme-toggle" id="themeBtn" aria-label="Tema Değiştir">Kintsugi</button>
       </div>
     </div>
   </header>
 
-  <main class="container">
-    <!-- TURKISH -->
-    <div class="lang-block" data-lang="tr">
-      <section class="hero">
-        <div class="badge-row">
-          <span class="badge accent">YCS STUDIO Resmi Portalı</span>
-          <span class="badge green">Google Play &amp; App Store Uyumlu</span>
-          <span class="badge">Bundle ID: com.oymastudio.oyma</span>
-        </div>
-        <h1>OYMA: Kil &amp; Seramik Bulmaca</h1>
-        <p class="subtitle">
-          100.000 matematiksel doğrulanmış bölüm, Sonsuz Oyma modu ve huzurlu seramik atölyesi için resmi Gizlilik Politikası, Kullanım Koşulları ve Oyuncu Destek Merkezi.
-        </p>
-        <div class="meta-strip">
-          <span><strong>Geliştirici:</strong> YCS STUDIO</span>
-          <span><strong>Platformlar:</strong> Android (Google Play) &amp; iOS (App Store)</span>
-          <span><strong>İletişim:</strong> <a href="mailto:furkanbnf@gmail.com">furkanbnf@gmail.com</a></span>
-        </div>
-      </section>
-
-      <section class="card-grid">
-        <article class="card">
-          <h2>Gizlilik Politikası</h2>
-          <p>GDPR (Google UMP), iOS App Tracking Transparency (ATT), KVKK ve CCPA kapsamında hangi verilerin işlendiğini ve rıza haklarınızı inceleyin.</p>
-          <div class="card-links">
-            <a class="btn primary" href="privacy.html?lang=tr">Gizlilik Politikası (TR/EN)</a>
-            <a class="btn" href="privacy-tr.html">Sadece Türkçe</a>
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <!-- TURKISH COPY -->
+          <div data-copy="tr">
+            <div class="eyebrow"><span class="dot-live"></span> Ücretsiz &amp; %100 İnternetsiz Seramik Bulmaca</div>
+            <div class="app-head">
+              <img class="hero-app-icon" src="assets/img/app-icon.webp" onerror="this.src='assets/img/app-icon.png'" alt="OYMA" width="78" height="78">
+              <h1>Blok dizme —<br>katmanları oy.</h1>
+            </div>
+            <p class="hero-sub">
+              Üst üste yığılmış kil ve porselen katmanlarını sürükleyerek oy, alttaki gizli rengi ortaya çıkar.
+              <strong>100.000+ bölüm</strong>, <strong>Sonsuz Oyma</strong> ve <strong>6 el yapımı seramik atölyesi</strong> — can sınırı yok, süre stresi yok.
+            </p>
           </div>
-        </article>
 
-        <article class="card">
-          <h2>Kullanım Koşulları</h2>
-          <p>Lisans kapsamı, uygulama içi satın alımlar (Reklamsız Başlangıç &amp; Altın paketleri), reklam kuralları ve Apple/Google mağaza şartları.</p>
-          <div class="card-links">
-            <a class="btn primary" href="terms.html?lang=tr">Kullanım Koşulları (TR/EN)</a>
-            <a class="btn" href="terms-tr.html">Sadece Türkçe</a>
+          <!-- ENGLISH COPY -->
+          <div data-copy="en" hidden>
+            <div class="eyebrow"><span class="dot-live"></span> Free &amp; 100% Offline Ceramic Puzzle</div>
+            <div class="app-head">
+              <img class="hero-app-icon" src="assets/img/app-icon.webp" onerror="this.src='assets/img/app-icon.png'" alt="CARVE" width="78" height="78">
+              <h1>Don’t place blocks —<br>carve the layers.</h1>
+            </div>
+            <p class="hero-sub">
+              Peel stacked stoneware and porcelain tiles off the board to uncover hidden colors underneath.
+              <strong>100,000+ verified levels</strong>, <strong>Endless Carve</strong>, and <strong>6 artisan ceramic themes</strong> — zero hearts, zero timers.
+            </p>
           </div>
-        </article>
 
-        <article class="card">
-          <h2>Destek &amp; SSS</h2>
-          <p>Satın alımları geri yükleme, gizlilik/reklam tercihlerini değiştirme, çevrimdışı oynama ve hata bildirimi rehberi.</p>
-          <div class="card-links">
-            <a class="btn primary" href="support.html?lang=tr">Destek Merkezi</a>
-            <a class="btn" href="app-ads.txt">app-ads.txt</a>
+          <!-- SMART OS-ORDERED STORE CTAS -->
+          <div class="cta-stack">
+            <div class="cta-row" id="ctaRow">
+              <a id="iosBtn" class="store-btn primary" href="https://apps.apple.com/app/id6854597978" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.68-.83 1.14-1.98 1.01-3.13-.98.04-2.17.65-2.87 1.47-.63.72-1.18 1.89-1.03 3.01 1.1.09 2.21-.53 2.89-1.35z"/></svg>
+                <span class="store-meta">
+                  <span class="store-kicker" data-i18n="ios_kicker">iPhone &amp; iPad</span>
+                  <span class="store-name">App Store</span>
+                </span>
+              </a>
+
+              <a id="androidBtn" class="store-btn" href="https://play.google.com/store/apps/details?id=com.oymastudio.oyma" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.61 1.814L13.793 12 3.61 22.186a1.52 1.52 0 0 1-.485-1.12V2.934c0-.436.185-.83.485-1.12zm11.27 11.27l2.79 2.79-11.25 6.4c-.5.285-1.05.33-1.52.14l9.98-9.33zm3.89-2.21l2.44 1.39c.76.43.76 1.53 0 1.96l-2.44 1.39-2.96-2.37 2.96-2.37zM4.9 1.586c.47-.19 1.02-.145 1.52.14l11.25 6.4-2.79 2.79L4.9 1.586z"/></svg>
+                <span class="store-meta">
+                  <span class="store-kicker" data-i18n="and_kicker">Android</span>
+                  <span class="store-name">Google Play</span>
+                </span>
+              </a>
+            </div>
+
+            <div class="android-beta-note">
+              <span data-i18n="beta_text">Android erken erişim testi açık:</span>
+              <a id="betaBtn" href="https://play.google.com/apps/testing/com.oymastudio.oyma" target="_blank" rel="noopener" data-i18n="beta_link">Test programına katıl &amp; indir →</a>
+            </div>
           </div>
-        </article>
-      </section>
 
-      <section class="doc-body">
-        <h2>Mağaza Veri Güvenliği Özeti</h2>
-        <div class="callout">
-          <strong>Hesap yok, kişisel profil yok:</strong> OYMA sizden ad, e-posta, telefon veya konum bilgisi talep etmez. Oyun ilerlemeniz yalnızca cihazınızda yerel olarak saklanır.
-        </div>
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>Kategori</th>
-                <th>Toplanma Durumu</th>
-                <th>Amaç &amp; Kontrol</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Ad, E-posta, Konum, Rehber</td>
-                <td><strong>Toplanmaz</strong></td>
-                <td>Uygulama tamamen üyeliksiz ve çevrimdışı oynanabilir.</td>
-              </tr>
-              <tr>
-                <td>Reklam Kimliği (GAID / IDFA)</td>
-                <td>İsteğe bağlı (Rızaya tabi)</td>
-                <td>Google AdMob &amp; Unity LevelPlay reklam sunumu. AB/UK'da Google UMP, iOS'ta ATT izni beklenir; <em>Ayarlar → Gizlilik &amp; Reklam Tercihleri</em> üzerinden değiştirilebilir.</td>
-              </tr>
-              <tr>
-                <td>Satın Alma Geçmişi</td>
-                <td>Sadece mağaza doğrulaması</td>
-                <td>Google Play Billing / Apple StoreKit (Unity IAP) ile Reklamsız paket ve Altın paketlerinin teslimi ve geri yüklenmesi.</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </section>
-    </div>
-
-    <!-- ENGLISH -->
-    <div class="lang-block" data-lang="en" hidden>
-      <section class="hero">
-        <div class="badge-row">
-          <span class="badge accent">YCS STUDIO Official Portal</span>
-          <span class="badge green">Google Play &amp; App Store Compliant</span>
-          <span class="badge">Bundle ID: com.oymastudio.oyma</span>
-        </div>
-        <h1>CARVE: Clay &amp; Tile Puzzle</h1>
-        <p class="subtitle">
-          Official Privacy Policy, Terms of Use, and Player Support portal for CARVE (OYMA) — featuring 100,000 mathematically verified levels and Endless Carve mode.
-        </p>
-        <div class="meta-strip">
-          <span><strong>Developer:</strong> YCS STUDIO</span>
-          <span><strong>Platforms:</strong> Android (Google Play) &amp; iOS (App Store)</span>
-          <span><strong>Contact:</strong> <a href="mailto:furkanbnf@gmail.com">furkanbnf@gmail.com</a></span>
-        </div>
-      </section>
-
-      <section class="card-grid">
-        <article class="card">
-          <h2>Privacy Policy</h2>
-          <p>Full disclosures covering Google UMP (GDPR), iOS App Tracking Transparency (ATT), CCPA/CPRA, KVKK, and Apple Privacy Manifest details.</p>
-          <div class="card-links">
-            <a class="btn primary" href="privacy.html?lang=en">Privacy Policy (EN/TR)</a>
-            <a class="btn" href="privacy-en.html">English Only</a>
+          <div class="proof-pills" data-copy="tr">
+            <span class="pill">✦ Can Yok · Bekleme Yok</span>
+            <span class="pill">✦ %100 İnternetsiz</span>
+            <span class="pill">✦ 6 Seramik Atölyesi</span>
+            <span class="pill">✦ Gerçekçi ASMR Sesler</span>
           </div>
-        </article>
 
-        <article class="card">
-          <h2>Terms of Use</h2>
-          <p>License terms, In-App Purchases (Ad-Free Starter &amp; Coin packs), ad disclosures, intellectual property, and App Store / Google Play terms.</p>
-          <div class="card-links">
-            <a class="btn primary" href="terms.html?lang=en">Terms of Use (EN/TR)</a>
-            <a class="btn" href="terms-en.html">English Only</a>
+          <div class="proof-pills" data-copy="en" hidden>
+            <span class="pill">✦ Zero Hearts · No Waiting</span>
+            <span class="pill">✦ 100% Offline Play</span>
+            <span class="pill">✦ 6 Ceramic Studios</span>
+            <span class="pill">✦ Crisp Tactile ASMR</span>
           </div>
-        </article>
 
-        <article class="card">
-          <h2>Player Support &amp; FAQ</h2>
-          <p>How to restore purchases, manage ad/privacy preferences, play offline, and reach our support team.</p>
-          <div class="card-links">
-            <a class="btn primary" href="support.html?lang=en">Support Center</a>
-            <a class="btn" href="app-ads.txt">app-ads.txt</a>
+          <!-- Desktop QR Code for instant phone scan -->
+          <div class="qr-card" aria-label="QR Code">
+            <div class="qr-box" id="qrMount"></div>
+            <div class="qr-copy">
+              <strong data-i18n="qr_title">Bilgisayardan mı bakıyorsun?</strong>
+              <span data-i18n="qr_sub">Kameranla okut, telefonunda doğrudan mağaza sayfasını aç.</span>
+            </div>
           </div>
-        </article>
-      </section>
+        </div>
 
-      <section class="doc-body">
-        <h2>Store Data Safety Snapshot</h2>
-        <div class="callout">
-          <strong>No account, no personal profile:</strong> CARVE never asks for your name, email, phone number, or GPS location. Game progress is stored strictly on your device.
+        <!-- LIVE GAMEPLAY PHONE PREVIEW -->
+        <div class="showcase">
+          <div class="phone-frame">
+            <div class="phone-screen">
+              <img id="previewImg" src="assets/img/shot_linen_tr.webp" alt="OYMA / CARVE Gameplay Preview" width="540" height="960">
+            </div>
+          </div>
+          <div class="shot-tabs" role="tablist" aria-label="Atölye Temaları">
+            <button type="button" class="shot-tab active" data-shot="linen" data-i18n="tab_linen">Sıcak Keten</button>
+            <button type="button" class="shot-tab" data-shot="kintsugi" data-i18n="tab_kintsugi">Kintsugi Altın</button>
+            <button type="button" class="shot-tab" data-shot="endless" data-i18n="tab_endless">Sonsuz Oyma</button>
+            <button type="button" class="shot-tab" data-shot="themes" data-i18n="tab_themes">6 Tema</button>
+          </div>
         </div>
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>Category</th>
-                <th>Collection Status</th>
-                <th>Purpose &amp; User Control</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Name, Email, Location, Contacts</td>
-                <td><strong>Not Collected</strong></td>
-                <td>No sign-in required; full offline puzzle play supported.</td>
-              </tr>
-              <tr>
-                <td>Device / Advertising ID (GAID / IDFA)</td>
-                <td>Consent-gated</td>
-                <td>Ad delivery &amp; measurement via Google AdMob and Unity LevelPlay after iOS ATT / Google UMP GDPR consent. Update anytime via <em>Settings → Privacy &amp; Ad Choices</em>.</td>
-              </tr>
-              <tr>
-                <td>Purchase History</td>
-                <td>Store verification only</td>
-                <td>Managed by Google Play Billing / Apple StoreKit (Unity IAP) to unlock and restore Ad-Free Starter and Coin packs.</td>
-              </tr>
-            </tbody>
-          </table>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div data-copy="tr">
+          <h2 class="section-title">3 saniyede anla, saatlerce bırakamadan oyna.</h2>
+          <div class="feat-grid">
+            <article class="feat-card">
+              <span class="feat-num">01</span>
+              <h3>Katmanlı Oyma Mekaniği</h3>
+              <p>Tahtayı doldurmak yerine üst üste yığılı seramik katmanları oyarsın; her hamlede alttan yeni renk ve kilitli kombinasyonlar açılır.</p>
+            </article>
+            <article class="feat-card">
+              <span class="feat-num">02</span>
+              <h3>100.000+ Bölüm &amp; Yaşayan Sonsuz Mod</h3>
+              <p>Çift sır, bazalt çapa, 5'li pentomino kalıplar ve alttan taze katman yükselen Sonsuz Oyma ile her oturum taze kalır.</p>
+            </article>
+            <article class="feat-card">
+              <span class="feat-num">03</span>
+              <h3>Önce Huzur, Sıfır Can Stresi</h3>
+              <p>Can bitti beklemesi yok, üyelik yok, metroda ve uçakta %100 internetsiz çalışır. Oynayarak Kintsugi, İznik ve Ege Yeşimi temalarını aç.</p>
+            </article>
+          </div>
         </div>
-      </section>
-    </div>
+
+        <div data-copy="en" hidden>
+          <h2 class="section-title">Learn in 3 seconds. Carve for hours.</h2>
+          <div class="feat-grid">
+            <article class="feat-card">
+              <span class="feat-num">01</span>
+              <h3>Reverse Block-Carving Depth</h3>
+              <p>Instead of filling an empty grid, you peel stacked ceramic layers away—uncovering hidden colors and unlocking trapped molds underneath.</p>
+            </article>
+            <article class="feat-card">
+              <span class="feat-num">02</span>
+              <h3>100,000+ Levels &amp; Living Endless Mode</h3>
+              <p>Double-glazed porcelain, basalt anchors, rotatable brass molds, and a Living Board Endless mode where fresh clay layers surge from below.</p>
+            </article>
+            <article class="feat-card">
+              <span class="feat-num">03</span>
+              <h3>Zero Hearts · 100% Offline Craft</h3>
+              <p>No energy timers, no account wall, works on flights and subways. Unlock Kintsugi Obsidian, Iznik Tile, Cappadocia Clay, and Aegean Jade just by playing.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <footer>
-    <span>&copy; 2026 YCS STUDIO. All rights reserved.</span>
-    <span>
-      <a href="privacy.html">Privacy Policy</a> &middot;
-      <a href="terms.html">Terms of Use</a> &middot;
-      <a href="support.html">Support</a>
-    </span>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div>© 2027 <strong>YCS STUDIO</strong> · OYMA / CARVE (<code>com.oymastudio.oyma</code>)</div>
+      <nav class="footer-links" aria-label="Legal & Support">
+        <a href="privacy.html" data-i18n="ft_privacy">Gizlilik Politikası</a>
+        <a href="terms.html" data-i18n="ft_terms">Kullanım Koşulları</a>
+        <a href="support.html" data-i18n="ft_support">Destek &amp; SSS</a>
+        <a href="app-ads.txt">app-ads.txt</a>
+        <a href="mailto:furkanbnf@gmail.com">furkanbnf@gmail.com</a>
+      </nav>
+    </div>
   </footer>
 
-  <script src="assets/legal.js"></script>
+  <script>
+    (function () {
+      const APP_STORE_ID = "6854597978";
+      const PLAY_PKG = "com.oymastudio.oyma";
+      const params = new URLSearchParams(window.location.search);
+
+      // Attribution parameters from Shorts / Reels / TikTok links (?src=yt_oyma_tr&v=kintsugi)
+      const src = (params.get("src") || params.get("utm_source") || "direct").replace(/[^a-zA-Z0-9_-]/g, "").slice(0, 48) || "direct";
+      const camp = (params.get("v") || params.get("utm_campaign") || "bio").replace(/[^a-zA-Z0-9_-]/g, "").slice(0, 48) || "bio";
+
+      const iosUrl = `https://apps.apple.com/app/id${APP_STORE_ID}?ct=${encodeURIComponent(src + "_" + camp)}&mt=8`;
+      const playReferrer = encodeURIComponent(`utm_source=${src}&utm_medium=social&utm_campaign=${camp}`);
+      const androidUrl = `https://play.google.com/store/apps/details?id=${PLAY_PKG}&referrer=${playReferrer}`;
+      const betaUrl = `https://play.google.com/apps/testing/${PLAY_PKG}`;
+
+      // Optional instant deep-redirect mode (?go=ios or ?go=android)
+      const go = (params.get("go") || "").toLowerCase();
+      if (go === "ios") { window.location.replace(iosUrl); return; }
+      if (go === "android") { window.location.replace(androidUrl); return; }
+
+      const iosBtn = document.getElementById("iosBtn");
+      const andBtn = document.getElementById("androidBtn");
+      const betaBtn = document.getElementById("betaBtn");
+      const ctaRow = document.getElementById("ctaRow");
+      iosBtn.href = iosUrl;
+      andBtn.href = androidUrl;
+      betaBtn.href = betaUrl;
+
+      // OS detection -> highlight visitor's native store first!
+      const ua = navigator.userAgent || "";
+      const isAndroid = /Android/i.test(ua);
+      const isIOS = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+      if (isAndroid) {
+        andBtn.classList.add("primary");
+        iosBtn.classList.remove("primary");
+        ctaRow.insertBefore(andBtn, iosBtn);
+      } else if (isIOS) {
+        iosBtn.classList.add("primary");
+        andBtn.classList.remove("primary");
+      }
+
+      // Translations
+      const DICT = {
+        tr: {
+          ios_kicker: "iPhone & iPad · Ücretsiz",
+          and_kicker: "Android · Ücretsiz",
+          beta_text: "Android erken erişim testi açık:",
+          beta_link: "Test programına katıl & indir →",
+          qr_title: "Bilgisayardan mı bakıyorsun?",
+          qr_sub: "Kameranla okut, telefonunda doğrudan mağaza sayfasını aç.",
+          tab_linen: "Sıcak Keten",
+          tab_kintsugi: "Kintsugi Altın",
+          tab_endless: "Sonsuz Oyma",
+          tab_themes: "6 Tema",
+          ft_privacy: "Gizlilik Politikası",
+          ft_terms: "Kullanım Koşulları",
+          ft_support: "Destek & SSS",
+          title: "OYMA — Katmanlı Seramik Bulmaca · Ücretsiz İndir"
+        },
+        en: {
+          ios_kicker: "iPhone & iPad · Free",
+          and_kicker: "Android · Free",
+          beta_text: "Android early access open:",
+          beta_link: "Join closed beta & install →",
+          qr_title: "Browsing on desktop?",
+          qr_sub: "Scan with your phone camera to open the download page directly.",
+          tab_linen: "Warm Linen",
+          tab_kintsugi: "Kintsugi Gold",
+          tab_endless: "Endless Mode",
+          tab_themes: "6 Themes",
+          ft_privacy: "Privacy Policy",
+          ft_terms: "Terms of Use",
+          ft_support: "Support & FAQ",
+          title: "CARVE: Clay & Tile Puzzle · Free Download"
+        }
+      };
+
+      const SHOTS = {
+        tr: {
+          linen: "assets/img/shot_linen_tr.webp",
+          kintsugi: "assets/img/shot_kintsugi_tr.webp",
+          endless: "assets/img/shot_endless_tr.webp",
+          themes: "assets/img/shot_themes_tr.webp"
+        },
+        en: {
+          linen: "assets/img/shot_linen_en.webp",
+          kintsugi: "assets/img/shot_kintsugi_en.webp",
+          endless: "assets/img/shot_endless_tr.webp",
+          themes: "assets/img/shot_themes_tr.webp"
+        }
+      };
+
+      let curLang = (params.get("lang") || "").toLowerCase();
+      if (curLang !== "tr" && curLang !== "en") {
+        curLang = (navigator.language || "tr").toLowerCase().startsWith("tr") ? "tr" : "en";
+      }
+      let curShot = "linen";
+
+      function applyLang(lang) {
+        curLang = lang;
+        document.documentElement.lang = lang;
+        document.title = DICT[lang].title;
+        document.querySelectorAll("[data-copy]").forEach(el => {
+          el.hidden = el.getAttribute("data-copy") !== lang;
+        });
+        document.querySelectorAll("[data-lang-btn]").forEach(btn => {
+          btn.classList.toggle("active", btn.getAttribute("data-lang-btn") === lang);
+        });
+        document.querySelectorAll("[data-i18n]").forEach(el => {
+          const k = el.getAttribute("data-i18n");
+          if (DICT[lang][k]) el.textContent = DICT[lang][k];
+        });
+        applyShot(curShot);
+      }
+
+      function applyShot(shot) {
+        curShot = shot;
+        const img = document.getElementById("previewImg");
+        img.src = (SHOTS[curLang] && SHOTS[curLang][shot]) || SHOTS.tr.linen;
+        document.querySelectorAll(".shot-tab").forEach(b => {
+          b.classList.toggle("active", b.getAttribute("data-shot") === shot);
+        });
+      }
+
+      document.querySelectorAll("[data-lang-btn]").forEach(btn => {
+        btn.addEventListener("click", () => applyLang(btn.getAttribute("data-lang-btn")));
+      });
+      document.querySelectorAll(".shot-tab").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const s = btn.getAttribute("data-shot");
+          applyShot(s);
+          if (s === "kintsugi") setTheme("kintsugi");
+          else if (s === "linen") setTheme("linen");
+        });
+      });
+
+      const themeBtn = document.getElementById("themeBtn");
+      function setTheme(t) {
+        if (t === "kintsugi") {
+          document.documentElement.setAttribute("data-theme", "kintsugi");
+          themeBtn.textContent = curLang === "tr" ? "Keten" : "Linen";
+        } else {
+          document.documentElement.removeAttribute("data-theme");
+          themeBtn.textContent = "Kintsugi";
+        }
+      }
+      themeBtn.addEventListener("click", () => {
+        const isDark = document.documentElement.getAttribute("data-theme") === "kintsugi";
+        setTheme(isDark ? "linen" : "kintsugi");
+      });
+
+      // Lightweight, crisp QR via official Google Charts-free public SVG fallback (pure deterministic matrix via qrserver or built-in minimal QR)
+      // Use zero-dependency crisp QR image from api.qrserver.com with graceful fallback
+      const qrMount = document.getElementById("qrMount");
+      const qrUrl = window.location.href.split("#")[0];
+      const qrImg = document.createElement("img");
+      qrImg.alt = "QR Code";
+      qrImg.width = 70;
+      qrImg.height = 70;
+      qrImg.loading = "lazy";
+      qrImg.src = "https://api.qrserver.com/v1/create-qr-code/?size=140x140&margin=2&color=201914&bgcolor=FFFFFF&data=" + encodeURIComponent(qrUrl);
+      qrImg.onerror = function () { qrMount.parentElement.style.display = "none"; };
+      qrMount.appendChild(qrImg);
+
+      applyLang(curLang);
+    })();
+  </script>
 </body>
 </html>
